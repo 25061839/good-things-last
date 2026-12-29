@@ -4,7 +4,7 @@ An interactive, English-language learning site about everyday water and energy c
 
 ## Live site
 
-[Open the published website](https://good-things-last.workspace-849647.chatgpt.site)
+[Open the published website](https://25061839.github.io/good-things-last/)
 
 ## What's inside
 
@@ -20,4 +20,4 @@ Open `index.html` in a browser. The site is a self-contained static page and nee
 
 ## GitHub Pages
 
-To host this page with GitHub Pages, open the repository's **Settings → Pages** and select **Deploy from a branch**, then choose **main** and **/(root)**.
+This page is published with GitHub Pages from the `main` branch.
